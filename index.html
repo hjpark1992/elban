@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>엘반 (중곡동) 청약 자료</title>
+<style>
+:root{
+  --bg:#f2f2f7; --card:#fff; --ink:#1c1c1e; --sub:#6e6e73; --line:#e5e5ea; --fill:#eeeef2;
+  --accent:#0f766e; --accent-soft:#e3f1ef; --warn:#b45309; --warn-soft:#fdf1e3;
+  --r:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Segoe UI Variable Text","Segoe UI","Malgun Gothic",sans-serif;
+  font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;word-break:keep-all}
+.num{font-variant-numeric:tabular-nums}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;color:inherit}
+
+/* 위 메뉴 */
+.nav{position:sticky;top:0;z-index:20;background:rgba(242,242,247,.82);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav-in{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px}
+.nav b{font-size:17px;letter-spacing:-.02em}
+.nav-links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav-links a{color:var(--sub);padding:6px 12px;border-radius:999px;white-space:nowrap;font-size:14px}
+.nav-links a:hover{background:var(--fill);color:var(--ink);text-decoration:none}
+
+.wrap{max-width:1180px;margin:0 auto;padding:24px 20px 80px}
+section{margin-top:44px}
+h2{font-size:22px;letter-spacing:-.02em;margin:0 0 4px}
+.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.card{background:var(--card);border-radius:var(--r);box-shadow:0 1px 2px rgba(0,0,0,.04)}
+
+/* 첫 화면 */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:16px}
+.hero-main{padding:28px;display:flex;flex-direction:column}
+.eyebrow{color:var(--sub);font-size:13px;margin:0}
+h1{font-size:40px;line-height:1.1;letter-spacing:-.035em;margin:6px 0 4px}
+.addr{color:var(--sub);margin:0}
+.dday{margin-top:auto;padding-top:26px;display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.dday-n{font-size:64px;font-weight:700;line-height:.95;letter-spacing:-.04em;color:var(--accent)}
+.dday-t b{display:block;font-size:17px}
+.dday-t span{color:var(--sub);font-size:14px}
+.hero-photo{padding:0;border:0;cursor:zoom-in;overflow:hidden;min-height:300px;background:#ddd center/cover no-repeat}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+.stat{padding:18px 20px}
+.stat small{color:var(--sub);font-size:13px;display:block}
+.stat b{font-size:28px;letter-spacing:-.03em;display:block;margin:2px 0}
+.stat span{color:var(--sub);font-size:13px}
+
+/* 먼저 볼 것 */
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.check{padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.dot{flex:none;width:10px;height:10px;border-radius:50%;margin-top:7px;background:var(--warn)}
+.dot.ok{background:var(--accent)}
+.check b{display:block;font-size:16px}
+.check span{color:var(--sub);font-size:14px;display:block}
+
+/* 고르는 단추 */
+.seg{display:inline-flex;background:var(--fill);border-radius:11px;padding:3px;gap:2px;flex-wrap:wrap}
+.seg button{border:0;background:transparent;padding:7px 14px;border-radius:9px;cursor:pointer;font-size:14px;color:var(--sub)}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.tools{display:flex;gap:20px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.tools label{color:var(--sub);font-size:13px;margin-right:8px}
+
+/* 표 */
+.tbl-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:760px}
+th,td{padding:12px 14px;text-align:right;white-space:nowrap}
+th{font-size:12.5px;color:var(--sub);font-weight:500;border-bottom:1px solid var(--line)}
+td{border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th:first-child,td:first-child,th.l,td.l{text-align:left}
+td.ho{font-weight:700;font-size:16px}
+.tag{display:inline-block;padding:2px 9px;border-radius:999px;background:var(--fill);font-size:12.5px;color:var(--sub)}
+.tag.a{background:var(--accent-soft);color:var(--accent)}
+td.adj{color:var(--accent);font-weight:600}
+td.adj small{display:block;color:var(--sub);font-weight:400;font-size:12px}
+.note{color:var(--sub);font-size:13px}
+.pill{border:0;background:var(--fill);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13px}
+.pill:hover{background:#e2e2e8}
+.foot{padding:14px 20px;border-top:1px solid var(--line);color:var(--sub);font-size:13px}
+
+/* 그림 목록 */
+h3{font-size:15px;margin:22px 0 10px;color:var(--sub);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.grid.plans{grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.tile{border:0;padding:0;background:var(--card);border-radius:16px;overflow:hidden;cursor:zoom-in;text-align:left;box-shadow:0 1px 2px rgba(0,0,0,.04);display:block}
+.tile img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#e9e9ee}
+.plans .tile img{aspect-ratio:1.414/1;object-fit:contain;background:#fff}
+.tile figcaption,.tile .cap{padding:10px 14px 12px;font-size:14px;font-weight:600}
+.tile .cap small{display:block;color:var(--sub);font-weight:400;font-size:12.5px}
+.tile:hover{box-shadow:0 6px 18px rgba(0,0,0,.10)}
+.tile:focus-visible,.pill:focus-visible,.seg button:focus-visible,.hero-photo:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 일정 */
+.steps{padding:6px 20px}
+.step{display:grid;grid-template-columns:170px 1fr auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.step:last-child{border-bottom:0}
+.step .d{font-weight:700}
+.step .w{color:var(--sub);font-size:14px}
+.step .s{font-size:12.5px;padding:2px 9px;border-radius:999px;background:var(--fill);color:var(--sub)}
+.step.next .s{background:var(--accent);color:#fff}
+.step.done{opacity:.5}
+
+/* 접는 상세 */
+details{margin-top:12px}
+details>summary{list-style:none;cursor:pointer;padding:16px 20px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:rotate(45deg);transition:transform .15s}
+details[open]>summary::after{transform:rotate(-135deg)}
+.rows{padding:0 20px 14px}
+.row{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:10px 0;border-top:1px solid var(--line);font-size:14.5px}
+.row>span:first-child{color:var(--sub)}
+.src{margin-top:44px;color:var(--sub);font-size:13px}
+.src p{margin:4px 0}
+
+/* 크게 보기 */
+.lb{position:fixed;inset:0;z-index:50;background:#0e0e10;display:none;flex-direction:column}
+.lb.on{display:flex}
+.lb-top{display:flex;align-items:center;gap:12px;padding:12px 16px;color:#fff}
+.lb-top b{flex:1;font-size:15px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-top span{color:#a1a1a6;font-size:13px}
+.lb-btn{border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:999px;padding:8px 14px;cursor:pointer;font-size:14px}
+.lb-btn:hover{background:rgba(255,255,255,.24)}
+.lb-stage{flex:1;overflow:auto;display:flex;padding:0 16px 16px}
+.lb-stage img{margin:auto;max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;background:#fff;border-radius:6px}
+.lb-stage.zoom{display:block}
+.lb-stage.zoom img{max-width:none;max-height:none;width:auto;cursor:zoom-out;display:block;margin:0 auto}
+.lb-arrow{position:fixed;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:22px;cursor:pointer}
+.lb-arrow:hover{background:rgba(255,255,255,.3)}
+.lb-prev{left:14px}.lb-next{right:14px}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .checks{grid-template-columns:1fr}
+  h1{font-size:34px}.dday-n{font-size:52px}
+  .step{grid-template-columns:1fr auto}.step .w{grid-column:1/-1}
+  .row{grid-template-columns:1fr;gap:2px}
+}
+@media (max-width:700px){
+  .wrap{padding:16px 14px 60px}
+  .nav-in{padding:10px 14px;gap:10px}
+  .hero-main{padding:22px}
+  .hero-photo{min-height:220px}
+  .stats{gap:10px}.stat{padding:14px 16px}.stat b{font-size:22px}
+  .tools{gap:10px}
+  .tools>div{width:100%}
+  .tools label{display:block;margin:0 0 6px}
+  .seg{display:flex}.seg button{flex:1;padding:8px 6px;font-size:13px}
+  .tbl-wrap{overflow:visible}
+  table{min-width:0;display:block}
+  thead{display:none}
+  tbody{display:block}
+  tbody tr{display:grid;grid-template-columns:auto auto 1fr;gap:6px 10px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
+  tbody tr:last-child{border-bottom:0}
+  td{padding:0;border:0;white-space:normal;text-align:left}
+  td:nth-child(3){text-align:right;color:var(--sub)}
+  td:nth-child(4){grid-column:1/3}
+  td:nth-child(4)::before{content:"보증금 ";color:var(--sub);font-size:13px}
+  td:nth-child(5){text-align:right}
+  td:nth-child(5)::before{content:"월세 ";color:var(--sub);font-size:13px}
+  td.adj{grid-column:1/-1}
+  td.adj::before{content:"조정하면 ";color:var(--sub);font-weight:400;font-size:13px}
+  td.adj small{display:inline;margin-left:6px}
+  td:nth-child(7),td:nth-child(8){grid-column:1/-1}
+  td:empty{display:none}
+  .grid,.grid.plans{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .tile .cap{padding:8px 10px 10px;font-size:13px}
+  .lb-arrow{top:auto;bottom:18px;transform:none}
+  .lb-top{padding:10px 12px;gap:8px}
+  .lb-stage{padding:0 8px 76px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="바로 가기">
+  <div class="nav-in">
+    <b>엘반</b>
+    <div class="nav-links">
+      <a href="#price">호실·가격</a>
+      <a href="#plan">평면도</a>
+      <a href="#photo">사진</a>
+      <a href="#date">일정</a>
+      <a href="#rule">자격·서류</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="card hero-main">
+      <p class="eyebrow">SH 2026년 2차 청년 매입임대 · 신규공급</p>
+      <h1>엘반</h1>
+      <p class="addr">광진구 용마산로3길 52 (중곡동 134-31)</p>
+      <div class="dday">
+        <div class="dday-n num" id="ddayN">D-</div>
+        <div class="dday-t"><b id="ddayT">인터넷 신청</b><span id="ddayS">1/18(월) 10:00 ~ 1/20(수) 17:00</span></div>
+      </div>
+    </div>
+    <button class="card hero-photo" id="heroPhoto" style="background-image:url('photos/ph18.jpg')" aria-label="건물 전경 사진 크게 보기"></button>
+  </div>
+
+  <div class="stats">
+    <div class="card stat"><small>공급</small><b class="num">18호</b><span>18세대 전부, 승강기 있음</span></div>
+    <div class="card stat"><small>주차</small><b class="num">6대</b><span>지하 1층 4대 · 지상 2대</span></div>
+    <div class="card stat"><small>전용면적</small><b class="num">25.5~40.0㎡</b><span>원룸 17호 · 분리형 1호</span></div>
+    <div class="card stat"><small>월세 (3순위 청년)</small><b class="num">36.8만~57.7만</b><span>보증금 3,570만~5,595만</span></div>
+  </div>
+
+  <section aria-labelledby="h-check">
+    <h2 id="h-check">먼저 볼 것</h2>
+    <p class="lead">신청 전에 알고 정할 네 가지</p>
+    <div class="checks">
+      <div class="card check"><i class="dot"></i><div><b>주차 6대, 세대는 18</b><span>도면 기준 지하 1층 4대(제한 높이 2.3m)와 건물 옆 지상 2대</span><span>배정 기준은 공고문에 없음 : 주거안심종합센터 02-490-1700</span></div></div>
+      <div class="card check"><i class="dot"></i><div><b>호실은 무작위 배정</b><span>주택형(26B · 29B · 39A) 하나만 골라 신청</span><span>배정된 호실은 변경 불가, 이 공고 안에서 1인 1주택</span></div></div>
+      <div class="card check"><i class="dot"></i><div><b>3순위는 1·2순위 다음</b><span>순위 → 가점 → 추첨 순서</span><span>가점 : 부모 무주택 2점, 청약통장 24회 이상 3점</span></div></div>
+      <div class="card check"><i class="dot"></i><div><b>관리비·청소비 별도</b><span>금액은 공고문에 없음, 계약 전 센터 확인</span><span>계약은 기본 금액, 보증금 조정은 계약 뒤 신청</span></div></div>
+    </div>
+  </section>
+
+  <section id="price" aria-labelledby="h-price">
+    <h2 id="h-price">호실·가격</h2>
+    <p class="lead">2~3순위 청년 기준, 보증금을 바꾸면 월세가 어떻게 되는지 함께 표시</p>
+    <div class="tools">
+      <div><label>주택형</label><span class="seg" id="segType"></span></div>
+      <div><label>보증금 조정</label><span class="seg" id="segDep"></span></div>
+    </div>
+    <div class="card">
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr>
+            <th>호실</th><th class="l">주택형</th><th>전용</th><th>보증금</th><th>월세</th><th id="thAdj">조정 후</th><th class="l">특징</th><th class="l">보기</th>
+          </tr></thead>
+          <tbody id="unitRows"></tbody>
+        </table>
+      </div>
+      <div class="foot">조정 후 금액은 공고문 전환 규칙으로 계산한 어림값 · 보증금은 60%까지 월세로(연 2.5%), 월세는 80%까지 보증금으로(연 6.7%) · 실제 금액은 센터 확인</div>
+    </div>
+  </section>
+
+  <section id="plan" aria-labelledby="h-plan">
+    <h2 id="h-plan">평면도</h2>
+    <p class="lead">누르면 크게 보기, 한 번 더 누르면 원래 크기 · <a href="elban-plans.pdf">원본 PDF 열기</a></p>
+    <h3>층별</h3>
+    <div class="grid plans" id="planFloor"></div>
+    <h3>세대별</h3>
+    <div class="grid plans" id="planUnit"></div>
+  </section>
+
+  <section id="photo" aria-labelledby="h-photo">
+    <h2 id="h-photo">사진</h2>
+    <p class="lead">SH가 올린 사진 23장</p>
+    <h3>외관·주변</h3>
+    <div class="grid" id="phOut"></div>
+    <h3>주차·공용</h3>
+    <div class="grid" id="phCommon"></div>
+    <h3>호실 내부</h3>
+    <div class="grid" id="phUnit"></div>
+  </section>
+
+  <section id="date" aria-labelledby="h-date">
+    <h2 id="h-date">일정</h2>
+    <p class="lead">진행 상황에 따라 바뀔 수 있음</p>
+    <div class="card steps" id="steps"></div>
+  </section>
+
+  <section id="rule" aria-labelledby="h-rule">
+    <h2 id="h-rule">자격·서류</h2>
+    <p class="lead">눌러서 펼치기</p>
+
+    <details class="card">
+      <summary>신청 자격 (3순위)</summary>
+      <div class="rows">
+        <div class="row"><span>대상</span><span>무주택 미혼 청년, 만 19~39세 (1986.12.29 ~ 2007.12.28 출생)</span></div>
+        <div class="row"><span>소득</span><span class="num">본인 월평균 4,576,036원 이하 (1인 가구 20%p 가산 포함)</span></div>
+        <div class="row"><span>자산</span><span class="num">총자산 2억 5,100만원 이하, 자동차 4,542만원 이하</span></div>
+        <div class="row"><span>기준일</span><span>공고일 2026.12.28, 사회보장정보시스템 조회값으로 판정</span></div>
+        <div class="row"><span>신청 불가</span><span>기혼자, 외국인</span></div>
+      </div>
+    </details>
+
+    <details class="card">
+      <summary>뽑는 방식과 가점</summary>
+      <div class="rows">
+        <div class="row"><span>순서</span><span>순위(1 → 2 → 3) → 가점 합계 → 전산 무작위 추첨</span></div>
+        <div class="row"><span>서류 대상</span><span>29B(12호) 3배수, 26B(5호)·39A(1호) 6배수</span></div>
+        <div class="row"><span>예비</span><span>공급호수의 2배, 당첨자 발표일부터 6개월</span></div>
+        <div class="row"><span>부모 무주택</span><span>2점 (부모 서명 필요)</span></div>
+        <div class="row"><span>청약통장</span><span>납입 24회 이상 3점, 12회 이상 2점, 6회 이상 1점</span></div>
+        <div class="row"><span>소득 50% 이하</span><span class="num">3점 (월 2,669,354원 이하)</span></div>
+        <div class="row"><span>장애인</span><span>본인 2점, 가구 1점</span></div>
+      </div>
+    </details>
+
+    <details class="card">
+      <summary>임대 조건</summary>
+      <div class="rows">
+        <div class="row"><span>기간</span><span>2년, 재계약 4회 (최장 10년), 재계약 때 소득·자산 다시 확인</span></div>
+        <div class="row"><span>보증금 → 월세</span><span class="num">보증금의 60%까지, 연 2.5% (100만원당 월 약 2,083원)</span></div>
+        <div class="row"><span>월세 → 보증금</span><span class="num">월세의 80%까지, 연 6.7% (1만원당 약 179만원)</span></div>
+        <div class="row"><span>전환 신청</span><span>기본 조건으로 계약한 뒤 잔금에 신청, 연 1회</span></div>
+        <div class="row"><span>대출</span><span>SH는 관여하지 않음, 주택도시기금 취급은행에 문의</span></div>
+        <div class="row"><span>다른 공공임대</span><span>당첨돼 있어도 그 집을 비우는 조건으로 입주 가능</span></div>
+      </div>
+    </details>
+
+    <details class="card">
+      <summary>준비물과 서류</summary>
+      <div class="rows">
+        <div class="row"><span>신청할 때</span><span>공동인증서·금융인증서·간편인증서 중 하나</span></div>
+        <div class="row"><span>가점용</span><span class="num">청약통장 순위확인서 : 청약홈 → 청약자격확인 → 순위확인서 발급 → 기타 임대주택용 → 주택관리번호 2026980230</span></div>
+        <div class="row"><span>서류 대상이 되면</span><span>개인정보 동의서, 금융정보 제공 동의서, 주민등록표등본, 가족관계증명서(상세)</span></div>
+        <div class="row"><span>발급 조건</span><span>2026.12.28 이후 발급, 주민등록번호 13자리 표시</span></div>
+        <div class="row"><span>보내는 곳</span><span>등기우편만 : (06336) 서울 강남구 개포로 621 서울주택도시개발공사 1층 매입주택공급부 청년매입임대주택 담당자 앞</span></div>
+      </div>
+    </details>
+
+    <details class="card">
+      <summary>문의처</summary>
+      <div class="rows">
+        <div class="row"><span>SH 콜센터</span><span class="num">1600-3456</span></div>
+        <div class="row"><span>주차·관리비·전환</span><span class="num">중랑·광진 주거안심종합센터 02-490-1700 (중랑구 봉우재로 101, 세이지움 상봉 2층)</span></div>
+        <div class="row"><span>신청하는 곳</span><span><a href="https://www.i-sh.co.kr/app" rel="noopener">SH 인터넷청약시스템</a></span></div>
+      </div>
+    </details>
+  </section>
+
+  <div class="src">
+    <p>출처 : SH 2026년 2차 청년 매입임대주택 입주자 모집공고(2026.12.28), 주택목록, 첨부 도면·사진 · <a href="https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315686" rel="noopener">공고 게시글</a></p>
+    <p>개인이 정리한 자료, 정확한 내용은 SH 공고문으로 확인</p>
+    <p>도면의 가구·비품은 설계 참고용, 실제 구비 여부는 주택 공개 때 확인</p>
+    <p>2026.12.30 정리</p>
+  </div>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="크게 보기">
+  <div class="lb-top">
+    <b id="lbCap"></b><span id="lbCnt" class="num"></span>
+    <button class="lb-btn" id="lbZoom">원래 크기</button>
+    <button class="lb-btn" id="lbClose">닫기</button>
+  </div>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
+  <button class="lb-arrow lb-prev" id="lbPrev" aria-label="이전">‹</button>
+  <button class="lb-arrow lb-next" id="lbNext" aria-label="다음">›</button>
+</div>
+
+<script>
+// 호실 : 주택목록 78~95번 (2~3순위 청년)
+const UNITS = [
+  {ho:101,type:'29B',area:29.86,dep:43950000,rent:452900,plan:'p12',ph:['ph01'],note:'확장형 발코니 2.47㎡'},
+  {ho:102,type:'29B',area:29.46,dep:42000000,rent:432800,plan:'p11',ph:['ph02'],note:'확장형 발코니 2.02㎡'},
+  {ho:103,type:'29B',area:29.99,dep:41250000,rent:425100,plan:'p15',ph:['ph03'],note:''},
+  {ho:104,type:'29B',area:29.96,dep:41250000,rent:425100,plan:'p13',ph:['ph04'],note:''},
+  {ho:105,type:'29B',area:29.98,dep:42150000,rent:434300,plan:'p14',ph:['ph05'],note:''},
+  {ho:201,type:'29B',area:29.86,dep:44400000,rent:457500,plan:'p12',ph:['ph01'],note:'확장형 발코니 2.47㎡'},
+  {ho:202,type:'29B',area:29.46,dep:42450000,rent:437400,plan:'p11',ph:['ph02'],note:'확장형 발코니 2.02㎡'},
+  {ho:203,type:'29B',area:29.99,dep:41700000,rent:429700,plan:'p15',ph:['ph03'],note:''},
+  {ho:204,type:'29B',area:29.96,dep:41700000,rent:429700,plan:'p13',ph:['ph04'],note:''},
+  {ho:205,type:'29B',area:29.98,dep:42600000,rent:439000,plan:'p14',ph:['ph05'],note:''},
+  {ho:301,type:'26B',area:27.76,dep:39300000,rent:405000,plan:'p09',ph:['ph07','ph08'],note:'베란다'},
+  {ho:302,type:'26B',area:26.00,dep:35700000,rent:367900,plan:'p07',ph:['ph09','ph10'],note:'베란다'},
+  {ho:303,type:'26B',area:26.60,dep:36450000,rent:375600,plan:'p08',ph:['ph11'],note:''},
+  {ho:304,type:'29B',area:29.96,dep:41700000,rent:429700,plan:'p13',ph:['ph04'],note:''},
+  {ho:305,type:'29B',area:29.98,dep:42600000,rent:439000,plan:'p14',ph:['ph05'],note:''},
+  {ho:401,type:'26B',area:25.48,dep:36450000,rent:375600,plan:'p06',ph:['ph12'],note:''},
+  {ho:402,type:'26B',area:28.04,dep:39750000,rent:409600,plan:'p10',ph:['ph13','ph14'],note:'베란다'},
+  {ho:403,type:'39A',area:39.99,dep:55950000,rent:576500,plan:'p16',ph:['ph15','ph16','ph17'],note:'방 + 거실, 베란다, 확장형 발코니'}
+];
+const PLANS = [
+  {id:'p01',g:'floor',t:'지하 1층',s:'주차 4대, 창고'},
+  {id:'p02',g:'floor',t:'1~2층',s:'101~105호, 201~205호, 지상 주차 2대'},
+  {id:'p03',g:'floor',t:'3층',s:'301~305호'},
+  {id:'p04',g:'floor',t:'4층',s:'401~403호'},
+  {id:'p05',g:'floor',t:'지붕·옥탑',s:''},
+  {id:'p17',g:'floor',t:'정면도',s:''},
+  {id:'p18',g:'floor',t:'우측면도·좌측면도',s:''},
+  {id:'p06',g:'unit',t:'401호',s:'26B · 25.48㎡'},
+  {id:'p07',g:'unit',t:'302호',s:'26B · 26.00㎡'},
+  {id:'p08',g:'unit',t:'303호',s:'26B · 26.60㎡'},
+  {id:'p09',g:'unit',t:'301호',s:'26B · 27.76㎡'},
+  {id:'p10',g:'unit',t:'402호',s:'26B · 28.04㎡'},
+  {id:'p11',g:'unit',t:'102호 · 202호',s:'29B · 29.46㎡'},
+  {id:'p12',g:'unit',t:'101호 · 201호',s:'29B · 29.86㎡'},
+  {id:'p13',g:'unit',t:'104호 · 204호 · 304호',s:'29B · 29.96㎡'},
+  {id:'p14',g:'unit',t:'105호 · 205호 · 305호',s:'29B · 29.98㎡'},
+  {id:'p15',g:'unit',t:'103호 · 203호',s:'29B · 29.99㎡'},
+  {id:'p16',g:'unit',t:'403호',s:'39A · 39.99㎡'}
+];
+const PHOTOS = [
+  {id:'ph18',g:'out',t:'건물 전경'},
+  {id:'ph20',g:'out',t:'주변 전경'},
+  {id:'ph21',g:'out',t:'주변 전경 2'},
+  {id:'ph22',g:'common',t:'지하 1층 주차장'},
+  {id:'ph06',g:'common',t:'1층 주차장'},
+  {id:'ph23',g:'common',t:'지하 1층 창고'},
+  {id:'ph19',g:'common',t:'옥탑층'},
+  {id:'ph01',g:'unit',t:'101호 · 201호 내부'},
+  {id:'ph02',g:'unit',t:'102호 · 202호 내부'},
+  {id:'ph03',g:'unit',t:'103호 · 203호 내부'},
+  {id:'ph04',g:'unit',t:'104호 · 204호 · 304호 내부'},
+  {id:'ph05',g:'unit',t:'105호 · 205호 · 305호 내부'},
+  {id:'ph07',g:'unit',t:'301호 내부'},
+  {id:'ph08',g:'unit',t:'301호 베란다'},
+  {id:'ph09',g:'unit',t:'302호 내부'},
+  {id:'ph10',g:'unit',t:'302호 베란다'},
+  {id:'ph11',g:'unit',t:'303호 내부'},
+  {id:'ph12',g:'unit',t:'401호 내부'},
+  {id:'ph13',g:'unit',t:'402호 내부'},
+  {id:'ph14',g:'unit',t:'402호 베란다'},
+  {id:'ph15',g:'unit',t:'403호 거실'},
+  {id:'ph16',g:'unit',t:'403호 방'},
+  {id:'ph17',g:'unit',t:'403호 베란다'}
+];
+const STEPS = [
+  {from:'2027-01-18T10:00',to:'2027-01-20T17:00',d:'1/18(월) ~ 1/20(수)',t:'인터넷 신청',w:'18일 10:00 시작, 20일 17:00 마감 · SH 인터넷청약시스템'},
+  {from:'2027-01-22T16:00',to:'2027-01-22T23:59',d:'1/22(금) 16:00',t:'서류심사 대상자 발표',w:'SH 누리집과 ARS 1600-3456, 따로 연락 없음'},
+  {from:'2027-01-25T00:00',to:'2027-01-29T23:59',d:'1/25(월) ~ 1/29(금)',t:'서류 제출',w:'등기우편만, 29일 소인까지'},
+  {from:'2027-02-01T00:00',to:'2027-05-19T23:59',d:'2월 ~ 5월',t:'자격 검증',w:'소득·자산·무주택 조회, 대상자에게 소명 안내'},
+  {from:'2027-05-20T16:00',to:'2027-05-20T23:59',d:'5/20(목) 16:00',t:'당첨자·예비자 발표',w:''},
+  {from:'2027-05-31T10:00',to:'2027-06-04T16:00',d:'5/31(월) ~ 6/4(금)',t:'주택 공개',w:'센터에 먼저 연락해 방문 시간 정하기'},
+  {from:'2027-06-07T00:00',to:'2027-06-10T17:00',d:'6/7(월) ~ 6/10(목)',t:'계약',w:'전자계약 6/7 ~ 6/9, 방문 계약 6/10'},
+  {from:'2027-06-28T00:00',to:'2027-08-26T23:59',d:'6/28(월) ~ 8/26(목)',t:'입주',w:'입주 2주 전까지 센터와 날짜 정하기'}
+];
+
+const $ = id => document.getElementById(id);
+const won = n => Math.round(n).toLocaleString('ko-KR');
+const man = n => Math.round(n / 10000).toLocaleString('ko-KR') + '만';
+
+// 보증금 조정 계산
+function adjust(u, mode){
+  if (mode === 'maxdep'){ const cut = u.rent * 0.8; return {dep: u.dep + cut * 12 / 0.067, rent: u.rent - cut}; }
+  const minDep = u.dep * 0.4;
+  const target = mode === 'min' ? minDep : Math.max(Number(mode), minDep);
+  return {dep: target, rent: u.rent + (u.dep - target) * 0.025 / 12, floor: mode !== 'min' && target > Number(mode)};
+}
+
+let fType = 'all', fDep = '20000000';
+const TYPES = [['all','전체 18'],['26B','26B 5호'],['29B','29B 12호'],['39A','39A 1호']];
+const DEPS = [['20000000','2,000만'],['30000000','3,000만'],['min','보증금 최소'],['maxdep','월세 최소']];
+
+function seg(el, opts, get, set){
+  el.innerHTML = '';
+  opts.forEach(([v, label]) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = label; b.setAttribute('aria-pressed', String(get() === v));
+    b.onclick = () => { set(v); seg(el, opts, get, set); renderUnits(); };
+    el.appendChild(b);
+  });
+}
+
+function renderUnits(){
+  const label = DEPS.find(d => d[0] === fDep)[1];
+  $('thAdj').textContent = '조정 후 (' + label + ')';
+  $('unitRows').innerHTML = UNITS.filter(u => fType === 'all' || u.type === fType).map(u => {
+    const a = adjust(u, fDep);
+    const roundRent = Math.round(a.rent / 100) * 100;
+    return `<tr>
+      <td class="ho num">${u.ho}호</td>
+      <td class="l"><span class="tag${u.type === '39A' ? ' a' : ''}">${u.type}</span></td>
+      <td class="num">${u.area.toFixed(2)}㎡</td>
+      <td class="num">${man(u.dep)}</td>
+      <td class="num">${won(u.rent)}원</td>
+      <td class="adj num">${man(a.dep)} / 약 ${won(roundRent)}원${a.floor ? '<small>이보다 낮출 수 없음</small>' : ''}</td>
+      <td class="l note">${u.note}</td>
+      <td class="l"><button class="pill" data-plan="${u.plan}">도면</button> <button class="pill" data-photo="${u.ph[0]}">사진 ${u.ph.length}</button></td>
+    </tr>`;
+  }).join('');
+}
+
+// 그림 목록
+const planSrc = p => ({src:'plans/' + p.id + '.png', thumb:'plans/t_' + p.id + '.jpg', cap:p.t + (p.s ? ' : ' + p.s : ''), t:p.t, s:p.s, id:p.id, plan:true});
+const photoSrc = p => ({src:'photos/' + p.id + '.jpg', thumb:'photos/t_' + p.id + '.jpg', cap:p.t, t:p.t, s:'', id:p.id});
+const PLAN_LIST = PLANS.map(planSrc), PHOTO_LIST = PHOTOS.map(photoSrc);
+
+function tiles(el, list, all){
+  el.innerHTML = '';
+  list.forEach(item => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'tile';
+    b.innerHTML = `<img decoding="async" src="${item.thumb}" alt="${item.cap}"><div class="cap">${item.t}${item.s ? `<small>${item.s}</small>` : ''}</div>`;
+    b.onclick = () => openLb(all, all.findIndex(x => x.id === item.id));
+    el.appendChild(b);
+  });
+}
+
+// 크게 보기
+let lbList = [], lbIdx = 0, lbFrom = null;
+function showLb(){
+  const it = lbList[lbIdx];
+  $('lbStage').classList.remove('zoom'); $('lbZoom').textContent = '원래 크기';
+  $('lbImg').src = it.src; $('lbImg').alt = it.cap;
+  $('lbCap').textContent = it.cap; $('lbCnt').textContent = (lbIdx + 1) + ' / ' + lbList.length;
+  $('lbStage').scrollTo(0, 0);
+}
+function openLb(list, idx){ lbFrom = document.activeElement; lbList = list; lbIdx = Math.max(0, idx); $('lb').classList.add('on'); document.body.style.overflow = 'hidden'; showLb(); $('lbClose').focus(); }
+function closeLb(){ $('lb').classList.remove('on'); document.body.style.overflow = ''; $('lbImg').src = ''; if (lbFrom) lbFrom.focus(); }
+function moveLb(d){ lbIdx = (lbIdx + d + lbList.length) % lbList.length; showLb(); }
+function zoomLb(){ const z = $('lbStage').classList.toggle('zoom'); $('lbZoom').textContent = z ? '화면에 맞춤' : '원래 크기'; }
+$('lbClose').onclick = closeLb; $('lbPrev').onclick = () => moveLb(-1); $('lbNext').onclick = () => moveLb(1);
+$('lbZoom').onclick = zoomLb; $('lbImg').onclick = zoomLb;
+$('lbStage').onclick = e => { if (e.target === $('lbStage')) closeLb(); };
+document.addEventListener('keydown', e => {
+  if (!$('lb').classList.contains('on')) return;
+  if (e.key === 'Escape') closeLb(); else if (e.key === 'ArrowLeft') moveLb(-1); else if (e.key === 'ArrowRight') moveLb(1);
+});
+$('unitRows').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.plan) openLb(PLAN_LIST, PLAN_LIST.findIndex(x => x.id === b.dataset.plan));
+  if (b.dataset.photo) openLb(PHOTO_LIST, PHOTO_LIST.findIndex(x => x.id === b.dataset.photo));
+});
+$('heroPhoto').onclick = () => openLb(PHOTO_LIST, 0);
+
+// 일정과 남은 날
+function renderSteps(){
+  const now = new Date();
+  const next = STEPS.findIndex(s => new Date(s.to) > now);
+  $('steps').innerHTML = STEPS.map((s, i) => {
+    const st = i < next || next === -1 ? 'done' : i === next ? 'next' : '';
+    const badge = st === 'done' ? '지남' : st === 'next' ? (new Date(s.from) <= now ? '진행 중' : '다음') : '예정';
+    return `<div class="step ${st}"><span class="d num">${s.d}</span><span><b>${s.t}</b><span class="w"> ${s.w}</span></span><span class="s">${badge}</span></div>`;
+  }).join('');
+  if (next === -1){ $('ddayN').textContent = '끝'; $('ddayT').textContent = '모든 일정 지남'; $('ddayS').textContent = ''; return; }
+  const s = STEPS[next], from = new Date(s.from), to = new Date(s.to);
+  const day0 = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  if (from > now){
+    const n = Math.round((day0(from) - day0(now)) / 86400000);
+    $('ddayN').textContent = n === 0 ? '오늘' : 'D-' + n; $('ddayT').textContent = s.t + ' 시작';
+  } else {
+    const n = Math.round((day0(to) - day0(now)) / 86400000);
+    $('ddayN').textContent = n === 0 ? '오늘' : 'D-' + n; $('ddayT').textContent = s.t + ' 마감';
+  }
+  $('ddayS').textContent = s.d + (s.w ? ' · ' + s.w.split(' · ')[0] : '');
+}
+
+seg($('segType'), TYPES, () => fType, v => fType = v);
+seg($('segDep'), DEPS, () => fDep, v => fDep = v);
+renderUnits();
+tiles($('planFloor'), PLAN_LIST.filter((x, i) => PLANS[i].g === 'floor'), PLAN_LIST);
+tiles($('planUnit'), PLAN_LIST.filter((x, i) => PLANS[i].g === 'unit'), PLAN_LIST);
+tiles($('phOut'), PHOTO_LIST.filter((x, i) => PHOTOS[i].g === 'out'), PHOTO_LIST);
+tiles($('phCommon'), PHOTO_LIST.filter((x, i) => PHOTOS[i].g === 'common'), PHOTO_LIST);
+tiles($('phUnit'), PHOTO_LIST.filter((x, i) => PHOTOS[i].g === 'unit'), PHOTO_LIST);
+renderSteps();
+</script>
+</body>
+</html>
